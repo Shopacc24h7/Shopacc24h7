@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shop Acc Game - Vinh</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body{font-family:Arial, sans-serif;max-width:800px;margin:20px auto;padding:10px}
+    h1{text-align:center}
+    .acc{border:1px solid #ccc;padding:12px;border-radius:10px;margin-bottom:15px}
+    img{max-width:100%;border-radius:10px}
+    .btn{display:inline-block;margin-top:8px;padding:8px 12px;border:1px solid #333;border-radius:6px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <h1>🎮 Shop Acc Game - Vinh 🎮</h1>
+
+  <div class="acc">
+    <h2>Acc Liên Minh - Cao Thủ, 120 Skin</h2>
+    <img src="https://via.placeholder.com/800x400?text=Screenshot+Acc" alt="Ảnh acc">
+    <p>• Rank: Cao Thủ mùa 10<br>
+       • Skin: 120 (Zed, Yasuo Arcana...)<br>
+       • Giá: 2.500.000₫<br>
+       • Thanh toán: Momo / Ngân hàng<br></p>
+    <a class="btn" href="https://m.me/yourfacebook" target="_blank">Liên hệ Mua</a>
+  </div>
+
+  <div class="acc">
+    <h2>Acc Valorant - Rank Diamond, Nhiều Skin</h2>
+    <img src="https://via.placeholder.com/800x400?text=Valorant+Account" alt="Ảnh acc">
+    <p>• Rank: Diamond<br>
+       • Skin: Prime, RGX, Ion...<br>
+       • Giá: 1.800.000₫</p>
+    <a class="btn" href="https://zalo.me/yourzalo" target="_blank">Liên hệ Zalo</a>
+  </div>
+
+  <footer style="text-align:center;margin-top:40px;">
+    <p>© 2025 Shop Acc Vinh | Liên hệ: 0123 456 789</p>
+  </footer>
+</body>
+</html>
